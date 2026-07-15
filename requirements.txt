@@ -1,0 +1,7 @@
+numpy>=1.21
+scipy>=1.7
+scikit-image>=0.19
+pillow>=9.0
+matplotlib>=3.5
+# optional — enables drag & drop onto the file list:
+# tkinterdnd2>=0.3
